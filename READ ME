@@ -1,0 +1,1 @@
+This study evaluates machine learning models for predicting dengue outbreaks in Malaysia using historical dengue cases and weather variables, and finds that LSTM best captures temporal patterns.
